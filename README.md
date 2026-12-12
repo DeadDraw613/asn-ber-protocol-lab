@@ -8,4 +8,20 @@
 
 ```
 
-Test application to play with ASN (Abstract Syntax Notation), and BER (Basic Encoding Rules)
+Test application to play with ASN (Abstract Syntax Notation), and BER (Basic Encoding Rules).
+
+---
+
+ASN.1 BER protocol lab
+
+usage: protocol.py [-h] (-s | -c | -l | -d PROTO) [-p PROTO] [-i ID | -a]
+
+options:
+-h, --help show this help message and exit
+-s, --server Run as TCP server
+-c, --client Run as TCP client
+-l, --list-protocols List discovered protocol names
+-d, --desc PROTO Print the ASN.1 schema for the specified protocol
+-p, --protocol PROTO Protocol directory name beneath protocols/ (client only)
+-i, --id ID Record ID to request
+-a, --all Request all records instead of a single record
