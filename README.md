@@ -12,6 +12,7 @@ Test application to play with ASN (Abstract Syntax Notation), and BER (Basic Enc
 
 ---
 
+```
 ASN.1 BER protocol lab
 
 usage: protocol.py [-h] (-s | -c | -l | -d PROTO) [-p PROTO] [-i ID | -a]
@@ -25,3 +26,4 @@ options:
 -p, --protocol PROTO Protocol directory name beneath protocols/ (client only)
 -i, --id ID Record ID to request
 -a, --all Request all records instead of a single record
+```
