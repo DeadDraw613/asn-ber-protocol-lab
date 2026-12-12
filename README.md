@@ -10,6 +10,14 @@
 
 Test application to play with ASN (Abstract Syntax Notation), and BER (Basic Encoding Rules).
 
+## Project Purpose
+
+This project is a Python-based learning and testing environment for ASN.1, BER encoding/decoding, TCP communication, and Wireshark analysis.
+
+The primary goal is to develop practical understanding of ASN.1 and BER, including the ability to manually inspect and interpret BER-encoded hexadecimal data captured from TCP traffic.
+
+This is an educational protocol laboratory, not a production application.
+
 ---
 
 ```
