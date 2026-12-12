@@ -1,0 +1,11 @@
+ProtocolLab DEFINITIONS ::= BEGIN
+
+User ::= SEQUENCE {
+    messageId INTEGER,
+    username  UTF8String,
+    active    BOOLEAN
+}
+
+Users ::= SEQUENCE OF User
+
+END

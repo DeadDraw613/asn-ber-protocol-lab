@@ -1,0 +1,19 @@
+[
+  {
+    "userId": 42,
+    "username": "Jason",
+    "email": "jason@example.com",
+    "active": true
+  },
+  {
+    "userId": 43,
+    "username": "Alice",
+    "email": "alice@example.com",
+    "active": true
+  },
+  {
+    "userId": 44,
+    "username": "Bob",
+    "active": false
+  }
+]

@@ -1,0 +1,21 @@
+MessagesProtocol DEFINITIONS ::= BEGIN
+
+MessageType ::= ENUMERATED {
+    text(0),
+    command(1),
+    notification(2)
+}
+
+Message ::= SEQUENCE {
+    messageId INTEGER,
+    type MessageType,
+    payload CHOICE {
+        text UTF8String,
+        command INTEGER,
+        notification OBJECT IDENTIFIER
+    }
+}
+
+Messages ::= SEQUENCE OF Message
+
+END

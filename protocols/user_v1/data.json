@@ -1,0 +1,17 @@
+[
+  {
+    "messageId": 42,
+    "username": "Jason",
+    "active": true
+  },
+  {
+    "messageId": 43,
+    "username": "Bob",
+    "active": false
+  },
+  {
+    "messageId": 44,
+    "username": "Dweezil",
+    "active": true
+  }
+]

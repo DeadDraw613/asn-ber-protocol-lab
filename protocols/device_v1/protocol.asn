@@ -1,0 +1,21 @@
+DeviceProtocol DEFINITIONS ::=
+BEGIN
+
+DeviceRequest ::= SEQUENCE {
+    deviceId INTEGER,
+    format CHOICE {
+        summary BOOLEAN,
+        detailed BOOLEAN
+    }
+}
+
+DeviceResponse ::= SEQUENCE {
+    deviceId INTEGER,
+    deviceName OCTET STRING,
+    manufacturer OCTET STRING OPTIONAL,
+    protocol OBJECT IDENTIFIER
+}
+
+Devices ::= SEQUENCE OF DeviceResponse
+
+END

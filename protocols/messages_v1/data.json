@@ -1,0 +1,23 @@
+[
+  {
+    "messageId": 100,
+    "type": "text",
+    "payload": {
+      "text": "Hello"
+    }
+  },
+  {
+    "messageId": 101,
+    "type": "command",
+    "payload": {
+      "command": 42
+    }
+  },
+  {
+    "messageId": 102,
+    "type": "notification",
+    "payload": {
+      "notification": "1.3.6.1.4.1.99999.1"
+    }
+  }
+]

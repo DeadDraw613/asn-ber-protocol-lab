@@ -1,0 +1,14 @@
+[
+  {
+    "deviceId": 101,
+    "deviceName": {"text": "Router-01"},
+    "manufacturer": {"text": "Example Networks"},
+    "protocol": "1.3.6.1.4.1.99999.1"
+  },
+  {
+    "deviceId": 102,
+    "deviceName": {"text": "Switch-01"},
+    "manufacturer": {"text": "Example Networks"},
+    "protocol": "1.3.6.1.4.1.99999.2"
+  }
+]

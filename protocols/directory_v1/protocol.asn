@@ -1,0 +1,12 @@
+DirectoryProtocol DEFINITIONS ::= BEGIN
+
+DirectoryUser ::= SEQUENCE {
+    userId INTEGER,
+    username UTF8String,
+    email UTF8String OPTIONAL,
+    active BOOLEAN
+}
+
+Directory ::= SEQUENCE OF DirectoryUser
+
+END
