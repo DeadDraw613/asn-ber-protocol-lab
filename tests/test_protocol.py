@@ -108,3 +108,36 @@ def test_get_protocol_definition_rejects_missing_type_file(tmp_path, monkeypatch
 
     with pytest.raises(FileNotFoundError, match="Top-level type file not found"):
         app.get_protocol_definition("user_v1")
+
+def test_encode_decode_round_trip(tmp_path):
+    asn_file = tmp_path / "protocol.asn"
+
+    asn_file.write_text("""
+    ProtocolLab DEFINITIONS ::= BEGIN
+
+    User ::= SEQUENCE {
+        messageId INTEGER,
+        username  UTF8String,
+        active    BOOLEAN
+    }
+
+    Users ::= SEQUENCE OF User
+
+    END
+    """)
+
+    # Arrange: compile the schema and prepare sample data
+    asn1_spec = app.load_asn1_schema(asn_file)
+
+    data = [
+        {"messageId": 42, "username": "Jason", "active": True},
+        {"messageId": 43, "username": "Bob", "active": False}
+    ]
+
+    # Act: encode the data, then decode the resulting BER bytes
+    encoded = app.encode_message(asn1_spec, "Users", data)
+    decoded = app.decode_message(asn1_spec, "Users", encoded)
+
+    # Assert: the decoded data matches the original
+    assert isinstance(encoded, bytes)
+    assert decoded == data
